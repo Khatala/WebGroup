@@ -1,0 +1,286 @@
+/* src/pages/institute/InstituteProfile.css */
+.screen-container {
+  background: #fff;
+  padding: 35px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.screen-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.back-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #f8f8f8;
+}
+
+/* Profile Form */
+.profile-form {
+  max-width: 800px;
+}
+
+.form-section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border: 1px solid #e0e0e0;
+}
+
+.form-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #374151;
+  font-size: 1.25rem;
+  border-bottom: 2px solid #f3f4f6;
+  padding-bottom: 10px;
+}
+
+/* Logo Section */
+.logo-section {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.logo-preview {
+  flex-shrink: 0;
+}
+
+.logo-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+}
+
+.logo-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  background: #f9fafb;
+  border: 2px dashed #d1d5db;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.logo-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.file-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.file-label {
+  background: #000;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.2s;
+  font-weight: bold;
+}
+
+.file-label:hover {
+  background: #333;
+}
+
+.file-input {
+  display: none;
+}
+
+.file-hint {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.remove-logo-button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-weight: bold;
+}
+
+.remove-logo-button:hover {
+  background: #c82333;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #000;
+  font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  font-size: 1rem;
+  color: #333;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: Arial, sans-serif;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.cancel-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cancel-button:hover {
+  background-color: #f8f8f8;
+}
+
+.submit-button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #333;
+}
+
+.submit-button:disabled {
+  background-color: #666;
+  border-color: #666;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+/* Message Styles */
+.message {
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  margin-top: 20px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.message.success {
+  background-color: #f8f8f8;
+  color: #000;
+  border-color: #000;
+}
+
+.message.error {
+  background-color: #f8f8f8;
+  color: #000;
+  border-color: #000;
+}
+
+/* Loading State */
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .logo-section {
+    flex-direction: column;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .screen-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,582 @@
+/* src/pages/institute/ApplicationDetails.css */
+.app-detail-screen-container {
+  background: #fff;
+  padding: 35px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.app-detail-screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.app-detail-screen-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.app-detail-welcome-message {
+  color: #666;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.app-detail-back-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.app-detail-back-button:hover {
+  background-color: #f8f8f8;
+}
+
+.app-detail-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 1200px) {
+  .app-detail-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.app-detail-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.app-detail-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background: #f8f8f8;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.app-detail-card-header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.app-detail-card-header svg {
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.app-detail-card-body {
+  padding: 25px;
+}
+
+.app-detail-info-item {
+  margin-bottom: 20px;
+}
+
+.app-detail-info-item label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.app-detail-info-item h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.app-detail-course-description {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.app-detail-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .app-detail-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.app-detail-status-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-detail-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.app-detail-decision-display {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.app-detail-decision-badge {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.app-detail-decision-badge.app-detail-decision-accepted {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.app-detail-decision-badge.app-detail-decision-waitlisted {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.app-detail-decision-badge.app-detail-decision-rejected {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.app-detail-decision-date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.app-detail-student-profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.app-detail-student-avatar {
+  position: relative;
+}
+
+.app-detail-student-avatar img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f0f0f0;
+}
+
+.app-detail-avatar-fallback {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  border: 3px solid #f0f0f0;
+}
+
+.app-detail-student-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.5rem;
+  color: #000;
+}
+
+.app-detail-student-email {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.app-detail-school-info {
+  margin-bottom: 25px;
+}
+
+.app-detail-school-name {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.app-detail-school-name h4 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.app-detail-graduation-year {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.app-detail-subjects-section {
+  margin-top: 25px;
+}
+
+.app-detail-subjects-table {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.app-detail-table-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  background: #f8f8f8;
+  padding: 12px 15px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.app-detail-table-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  padding: 12px 15px;
+  border-top: 1px solid #f0f0f0;
+  align-items: center;
+}
+
+.app-detail-table-row:nth-child(even) {
+  background: #fafafa;
+}
+
+.app-detail-subject-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.app-detail-grade-badge {
+  padding: 4px 10px;
+  background: #000;
+  color: white;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-block;
+  text-align: center;
+}
+
+.app-detail-documents-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.app-detail-document-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.app-detail-document-icon {
+  font-size: 28px;
+  min-width: 40px;
+}
+
+.app-detail-pdf-icon {
+  color: #dc3545;
+}
+
+.app-detail-image-icon {
+  color: #17a2b8;
+}
+
+.app-detail-document-info {
+  flex: 1;
+}
+
+.app-detail-document-info h4 {
+  margin: 0 0 5px 0;
+  font-size: 1rem;
+  color: #000;
+}
+
+.app-detail-file-name {
+  margin: 0 0 5px 0;
+  font-size: 0.85rem;
+  color: #666;
+  word-break: break-all;
+}
+
+.app-detail-file-meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.app-detail-download-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #000;
+  color: white;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.app-detail-download-btn:hover:not(:disabled) {
+  background: #333;
+  border-color: #333;
+}
+
+.app-detail-download-btn:disabled {
+  background: #666;
+  border-color: #666;
+  cursor: not-allowed;
+}
+
+.app-detail-actions-card {
+  border: 2px solid #e0e0e0;
+}
+
+.app-detail-decision-description {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 20px 0;
+}
+
+.app-detail-decision-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.app-detail-decision-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  border: 2px solid;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.app-detail-accept-btn {
+  background: #155724;
+  color: white;
+  border-color: #155724;
+}
+
+.app-detail-accept-btn:hover:not(:disabled) {
+  background: #0c3b1a;
+  border-color: #0c3b1a;
+}
+
+.app-detail-waitlist-btn {
+  background: #856404;
+  color: white;
+  border-color: #856404;
+}
+
+.app-detail-waitlist-btn:hover:not(:disabled) {
+  background: #5a4503;
+  border-color: #5a4503;
+}
+
+.app-detail-reject-btn {
+  background: #721c24;
+  color: white;
+  border-color: #721c24;
+}
+
+.app-detail-reject-btn:hover:not(:disabled) {
+  background: #4d1319;
+  border-color: #4d1319;
+}
+
+.app-detail-decision-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.app-detail-decision-note {
+  margin: 15px 0 0 0;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+  font-style: italic;
+}
+
+.app-detail-quick-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.app-detail-quick-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.app-detail-quick-action-btn:hover {
+  background: #f8f8f8;
+}
+
+.app-detail-loading,
+.app-detail-error-container {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.app-detail-loading {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.app-detail-error-container {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: #f8f8f8;
+}
+
+.app-detail-error-container h2 {
+  margin: 0 0 15px 0;
+  color: #000;
+  font-size: 1.5rem;
+}
+
+.app-detail-error-container p {
+  color: #666;
+  margin: 0 0 25px 0;
+  font-size: 1rem;
+}
+
+.app-detail-fee-amount {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000;
+  margin: 0;
+}
+
+.app-detail-no-data {
+  color: #999;
+  font-style: italic;
+  text-align: center;
+  padding: 30px 20px;
+  background: #f8f8f8;
+  border-radius: 6px;
+}
+
+.app-detail-left-column {
+  grid-column: 1;
+}
+
+.app-detail-right-column {
+  grid-column: 2;
+}
+
+@media (max-width: 1200px) {
+  .app-detail-left-column,
+  .app-detail-right-column {
+    grid-column: 1;
+  }
+}
+
+.app-detail-admission-decision {
+  margin-top: 20px;
+}
+
+@media print {
+  .app-detail-back-button,
+  .app-detail-decision-actions,
+  .app-detail-quick-actions,
+  .app-detail-download-btn {
+    display: none !important;
+  }
+  
+  .app-detail-screen-container {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+  }
+  
+  .app-detail-card {
+    break-inside: avoid;
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,316 @@
+/* src/pages/institute/EditCourse.css */
+.screen-container {
+  background: #fff;
+  padding: 35px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.screen-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.back-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #f8f8f8;
+}
+
+/* Form Styles */
+.form {
+  max-width: 600px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #000;
+  font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  font-size: 1rem;
+  color: #333;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: Arial, sans-serif;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.cancel-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cancel-button:hover {
+  background-color: #f8f8f8;
+}
+
+.submit-button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #333;
+}
+
+.submit-button:disabled {
+  background-color: #666;
+  border-color: #666;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+/* Message Styles */
+.message {
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  margin-top: 20px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.message.success {
+  background-color: #f8f8f8;
+  color: #000;
+  border-color: #000;
+}
+
+.message.error {
+  background-color: #f8f8f8;
+  color: #000;
+  border-color: #000;
+}
+
+/* Checkbox styles */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Image Upload Styles */
+.image-upload-container {
+  margin-bottom: 1rem;
+}
+
+.image-upload-area {
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  background: #fafafa;
+}
+
+.image-upload-input {
+  display: none;
+}
+
+.image-upload-label {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+}
+
+.image-upload-label i {
+  font-size: 2rem;
+  color: #007bff;
+}
+
+.image-upload-label span {
+  font-weight: 500;
+  color: #333;
+}
+
+.image-upload-label small {
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.image-preview {
+  position: relative;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.preview-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(220, 53, 69, 0.9);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.remove-image-btn:hover {
+  background: #dc3545;
+}
+
+/* Loading States */
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .image-preview {
+    max-width: 100%;
+  }
+  
+  .preview-image {
+    height: 150px;
+  }
+  
+  .screen-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+}
+/* Add these to src/pages/institute/EditCourse.css */
+
+.current-image-note,
+.new-image-note {
+  text-align: center;
+  margin-top: 8px;
+  font-style: italic;
+  color: #666;
+}
+
+.current-image-note small,
+.new-image-note small {
+  font-size: 0.8rem;
+}
+
+.current-image-info {
+  color: #007bff !important;
+  font-weight: 500;
+}
+
+.checkbox-help {
+  display: block;
+  margin-top: 4px;
+  color: #666;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* Debug info styles - optional */
+.debug-info {
+  background: #f8f8f8;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+  font-size: 0.8rem;
+  color: #666;
+}

@@ -1,0 +1,1205 @@
+/* src/pages/institute/FacultyCourses.css */
+.screen-container {
+  background: #fff;
+  padding: 35px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.screen-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.screen-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.back-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #f8f8f8;
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background-color: #333;
+}
+
+/* Faculty Description */
+.faculty-description {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  padding: 20px;
+  background: #f8f8f8;
+  border-radius: 8px;
+}
+
+/* Courses Section */
+.courses-section h2 {
+  margin: 0 0 25px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 50px;
+  color: #666;
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.primary-button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 15px 35px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.primary-button:hover {
+  background-color: #333;
+}
+
+/* Courses Grid */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 350px)); /* Fixed width */
+  gap: 25px;
+  justify-content: center; /* Center the grid */
+}
+
+.course-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 350px; /* Fixed width for all cards */
+  transition: all 0.3s ease;
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 20px 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.course-name {
+  margin: 0;
+  color: #000;
+  font-size: 1rem !important;
+  font-weight: bold;
+  flex: 1;
+  margin-right: 15px;
+}
+
+.course-actions-icons {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.icon-button {
+  background: none;
+  border: 1px solid #e0e0e0;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.icon-button:hover {
+  background-color: #f8f8f8;
+  border-color: #ccc;
+}
+
+.icon-button.edit:hover {
+  color: #28a745;
+  border-color: #28a745;
+}
+
+.icon-button.delete:hover {
+  color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Course Image */
+.course-image-container {
+  position: relative;
+  height: 180px; /* Fixed image height */
+  width: 100%; /* Full width of card */
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.course-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures image fills container without distortion */
+  transition: transform 0.3s ease;
+}
+
+.course-image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: #f8f8f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  gap: 10px;
+}
+
+.course-image-placeholder i {
+  font-size: 2rem;
+  color: #ccc;
+}
+
+.course-fee-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #000;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Course Content */
+.course-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-height: 100px; /* Ensure minimum content height */
+}
+
+.course-description {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.course-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.course-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.course-detail-item i {
+  color: #666;
+  width: 16px;
+}
+
+.course-status {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-badge.active {
+  background: #000;
+  color: #fff;
+}
+
+.status-badge.inactive {
+  background: #fff;
+  color: #000;
+}
+
+.featured-badge {
+  padding: 4px 8px;
+  background: #ffd700;
+  color: #000;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Loading and Error States */
+.loading, .error {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.error {
+  color: #000;
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+/* Delete Confirmation Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 8px;
+  padding: 0;
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  animation: modalSlideIn 0.2s ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 25px 25px 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-header .warning-icon {
+  color: #000;
+  font-size: 1.3rem;
+}
+
+.modal-header h3 {
+  margin: 0;
+  color: #000;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.modal-body {
+  padding: 25px;
+}
+
+.modal-body p {
+  margin: 0 0 15px;
+  color: #333;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.modal-body .warning-text {
+  color: #000;
+  background-color: #f8f8f8;
+  padding: 15px;
+  border-radius: 4px;
+  border: 1px solid #000;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.modal-body strong {
+  color: #000;
+  font-weight: bold;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 20px 25px 25px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.cancel-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.cancel-button:hover:not(:disabled) {
+  background-color: #f8f8f8;
+}
+
+.delete-confirm-button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.delete-confirm-button:hover:not(:disabled) {
+  background-color: #333;
+}
+
+.delete-confirm-button:disabled {
+  background-color: #666;
+  border-color: #666;
+  cursor: not-allowed;
+}
+
+.cancel-button:disabled {
+  background-color: #f8f8f8;
+  color: #666;
+  border-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .course-actions-icons {
+    align-self: flex-end;
+  }
+  
+  .screen-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  
+  .screen-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  
+  .modal-actions {
+    flex-direction: column;
+  }
+  
+  .cancel-button,
+  .delete-confirm-button {
+    width: 100%;
+  }
+}
+
+
+/* Course Edit Form */
+.course-edit-form {
+  padding: 0;
+}
+
+.edit-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.edit-form-header h3 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.edit-form-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.save-button {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.save-button:hover:not(:disabled) {
+  background-color: #333;
+}
+
+.save-button:disabled {
+  background-color: #666;
+  border-color: #666;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.cancel-edit-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cancel-edit-button:hover {
+  background-color: #f8f8f8;
+}
+
+.edit-form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Form styles EXACTLY like AddCourse */
+.course-edit-form .form-group {
+  margin-bottom: 25px;
+}
+
+.course-edit-form .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #000;
+  font-size: 1rem;
+}
+
+.course-edit-form input,
+.course-edit-form select,
+.course-edit-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  background-color: #fff;
+  font-size: 1rem;
+  color: #333;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.course-edit-form input:focus,
+.course-edit-form select:focus,
+.course-edit-form textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.course-edit-form textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: Arial, sans-serif;
+}
+
+.course-edit-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* Checkbox styles */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Image upload styles EXACTLY like AddCourse */
+.course-edit-form .image-upload-container {
+  margin-bottom: 1rem;
+}
+
+.course-edit-form .image-upload-area {
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  background: #fafafa;
+}
+
+.course-edit-form .image-upload-input {
+  display: none;
+}
+
+.course-edit-form .image-upload-label {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+}
+
+.course-edit-form .image-upload-label i {
+  font-size: 2rem;
+  color: #007bff;
+}
+
+.course-edit-form .image-upload-label span {
+  font-weight: 500;
+  color: #333;
+}
+
+.course-edit-form .image-upload-label small {
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.course-edit-form .image-preview {
+  position: relative;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.course-edit-form .preview-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+}
+
+.course-edit-form .remove-image-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(220, 53, 69, 0.9);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.course-edit-form .remove-image-btn:hover {
+  background: #dc3545;
+}
+
+/* Responsive design for edit form */
+@media (max-width: 768px) {
+  .edit-form-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  
+  .edit-form-actions {
+    flex-direction: column;
+  }
+  
+  .course-edit-form .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-edit-form .image-preview {
+    max-width: 100%;
+  }
+  
+  .course-edit-form .preview-image {
+    height: 150px;
+  }
+}
+.course-card:hover {
+  border-color: #000;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Requirements Modal Styles */
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+/* Modal Content */
+.requirements-modal {
+  background: #fff;
+  border-radius: 8px;
+  padding: 0;
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  animation: modalSlideIn 0.2s ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Modal Header */
+.requirements-modal .modal-header {
+  padding: 25px 25px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.requirements-modal .modal-header h3 {
+  margin: 0;
+  color: #000;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Modal Body */
+.requirements-modal .modal-body {
+  padding: 25px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Form Groups */
+.requirements-modal .form-group {
+  margin-bottom: 25px;
+}
+
+.requirements-modal .form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #000;
+  font-size: 1rem;
+}
+
+/* Requirement Input Group */
+.requirement-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.requirement-input-group select {
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #333;
+  font-size: 0.95rem;
+  min-width: 120px;
+}
+
+.requirement-input-group select:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.requirement-input-group input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.requirement-input-group input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.requirement-input-group input::placeholder {
+  color: #999;
+}
+
+.requirement-input-group button {
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.requirement-input-group button:hover {
+  background-color: #333;
+}
+
+/* Subject Input Group */
+.subject-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.subject-input-group input {
+  flex: 2;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.subject-input-group input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.subject-input-group input::placeholder {
+  color: #999;
+}
+
+.subject-input-group select {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #333;
+  font-size: 0.95rem;
+  min-width: 120px;
+}
+
+.subject-input-group select:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.subject-input-group button {
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.subject-input-group button:hover {
+  background-color: #333;
+}
+
+/* Requirements List */
+.requirements-list {
+  margin-top: 30px;
+}
+
+.requirements-list h4 {
+  margin: 0 0 15px 0;
+  color: #000;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.no-requirements {
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  padding: 30px;
+  background: #f8f8f8;
+  border: 1px dashed #e0e0e0;
+  border-radius: 8px;
+}
+
+.requirements-list ul {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+/* Requirement Item */
+.requirement-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.requirement-item:last-child {
+  border-bottom: none;
+}
+
+.requirement-item:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+.requirement-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Requirement Type */
+.req-type {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: white;
+  min-width: 80px;
+  text-align: center;
+  border: 1px solid transparent;
+}
+
+.req-type[data-type="general"] {
+  background-color: #666;
+  border-color: #555;
+}
+
+.req-type[data-type="subject"] {
+  background-color: #000;
+  border-color: #000;
+}
+
+.req-type[data-type="document"] {
+  background-color: #333;
+  border-color: #222;
+}
+
+.req-type[data-type="test"] {
+  background-color: #111;
+  border-color: #000;
+}
+
+.req-type[data-type="other"] {
+  background-color: #222;
+  border-color: #111;
+}
+
+/* Requirement Text */
+.req-text {
+  flex: 1;
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 0 15px;
+}
+
+/* Requirement Actions */
+.req-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.required-btn, .optional-btn {
+  padding: 6px 12px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  transition: all 0.2s;
+  min-width: 100px;
+  justify-content: center;
+}
+
+.required-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+.required-btn:hover {
+  background-color: #333;
+  border-color: #333;
+}
+
+.optional-btn {
+  background-color: #fff;
+  color: #000;
+}
+
+.optional-btn:hover {
+  background-color: #f8f8f8;
+}
+
+.remove-requirement {
+  background: none;
+  border: 1px solid #e0e0e0;
+  color: #666;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+}
+
+.remove-requirement:hover {
+  background-color: #f8f8f8;
+  border-color: #ccc;
+  color: #000;
+}
+
+/* Modal Actions */
+.requirements-modal .modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 20px 25px 25px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.cancel-button {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.cancel-button:hover:not(:disabled) {
+  background-color: #f8f8f8;
+}
+
+.save-button {
+  padding: 12px 25px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.save-button:hover:not(:disabled) {
+  background-color: #333;
+}
+
+.save-button:disabled {
+  background-color: #666;
+  border-color: #666;
+  cursor: not-allowed;
+}
+
+.cancel-button:disabled {
+  background-color: #f8f8f8;
+  color: #666;
+  border-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+/* Scrollbar Styling */
+.requirements-list ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+.requirements-list ul::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.requirements-list ul::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.requirements-list ul::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .requirements-modal {
+    margin: 10px;
+  }
+  
+  .requirement-input-group,
+  .subject-input-group {
+    flex-direction: column;
+  }
+  
+  .requirement-input-group select,
+  .requirement-input-group input,
+  .requirement-input-group button,
+  .subject-input-group input,
+  .subject-input-group select,
+  .subject-input-group button {
+    width: 100%;
+  }
+  
+  .requirement-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+  
+  .req-text {
+    margin: 0;
+    text-align: center;
+  }
+  
+  .req-actions {
+    justify-content: center;
+  }
+  
+  .requirements-modal .modal-actions {
+    flex-direction: column;
+  }
+  
+  .cancel-button,
+  .save-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .requirements-modal .modal-body {
+    padding: 15px;
+  }
+  
+  .req-type {
+    align-self: center;
+  }
+}
